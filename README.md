@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [SnapApp](https://snapapp.im/): 原生 macOS 截图与标注工具（区域/窗口截图、箭头、方框、文字、高亮免费；Pro 一次性买断支持模糊、隐私涂黑、步骤编号、离线 OCR）及 11 款 100% 浏览器本地运行的免费截图处理工具（零上传、无水印）。
 
 ## 前端开发框架
 ### Web
